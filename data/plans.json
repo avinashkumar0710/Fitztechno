@@ -1,0 +1,58 @@
+[
+    {
+        "id": "p1",
+        "title": "Monthly",
+        "price": "1000",
+        "subtitle": "\/ mo (est.)",
+        "badge": "Flexible",
+        "best": false,
+        "features": [
+            "Full AC unisex floor access",
+            "Strength & cardio equipment",
+            "General floor trainer guidance",
+            "Morning & evening shift access"
+        ]
+    },
+    {
+        "id": "p3",
+        "title": "Quarterly (3 Months)",
+        "price": "2500",
+        "subtitle": "rate",
+        "badge": "Popular",
+        "best": true,
+        "features": [
+            "All Monthly plan benefits",
+            "Lower effective monthly cost",
+            "Structured workout split",
+            "General nutrition guidance"
+        ]
+    },
+    {
+        "id": "p6",
+        "title": "Half-Yearly (6 Months)",
+        "price": "5000",
+        "subtitle": "\/ 6 mo",
+        "badge": "Commitment",
+        "best": false,
+        "features": [
+            "All Quarterly benefits",
+            "CrossFit, HIIT & boxing access",
+            "Progress & form check-ins",
+            "Seasonal offer eligibility"
+        ]
+    },
+    {
+        "id": "p12",
+        "title": "Annual (12 Months)",
+        "price": "11000",
+        "subtitle": "monthly rate",
+        "badge": "Best Value",
+        "best": false,
+        "features": [
+            "Full-year uninterrupted access",
+            "Best per-month savings",
+            "All floor & functional zones",
+            "Priority seasonal discounts"
+        ]
+    }
+]

@@ -1,0 +1,16 @@
+[
+    {
+        "id": "td07dddaf",
+        "name": "Pulkit",
+        "role": "Strength & Nutrition Coach",
+        "phone": "7869114834",
+        "shift": "Morning (5:00 AM – 10:00 AM)",
+        "join_date": "2026-12-03",
+        "salary": 12000,
+        "paid_month": 0,
+        "payouts": [],
+        "attendance": [
+            "2026-12-03"
+        ]
+    }
+]

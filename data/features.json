@@ -1,0 +1,26 @@
+{
+    "flags": {
+        "members": false,
+        "trainers": false,
+        "leads": true,
+        "media": true,
+        "analytics": true,
+        "rates": true,
+        "visitors": true,
+        "questions": true,
+        "logs": true,
+        "backup": true,
+        "reviews_sync": true,
+        "profile_edit": true,
+        "site_chat": true,
+        "site_booking": true,
+        "site_clock": true,
+        "site_reviews": true
+    },
+    "hide_disabled_tabs": true,
+    "plan_label": "Full Access Plan",
+    "lock_message": "This feature is currently disabled on your plan. Please contact your developer\/service provider to activate it.",
+    "support_contact": "7869114834",
+    "super_pass_hash": "",
+    "updated_at": "2026-12-07 12:02:36"
+}

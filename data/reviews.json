@@ -1,0 +1,59 @@
+{
+    "rating": 4.8,
+    "total_reviews": 243,
+    "justdial_ratings": 263,
+    "source": "Google & Justdial Verified Summary",
+    "last_updated": "2026-12-03 16:57:30",
+    "synced_month": "",
+    "next_auto_update": "2026-12-31",
+    "reviews": [
+        {
+            "id": "rev1",
+            "author": "Verified Justdial Member",
+            "rating": 5,
+            "source": "Justdial",
+            "time_desc": "Verified Rating",
+            "text": "Supportive and attentive trainers who pay equal attention to all trainees without partiality. Great atmosphere for both beginners and serious lifters."
+        },
+        {
+            "id": "rev2",
+            "author": "Smriti Nagar Member",
+            "rating": 5,
+            "source": "Google",
+            "time_desc": "4.8★ Google Summary",
+            "text": "Well-equipped unisex gym in Smriti Nagar with modern strength machines, cardio setup, and air conditioning. Best place on Junwani Road."
+        },
+        {
+            "id": "rev3",
+            "author": "Bhilai Fitness Enthusiast",
+            "rating": 5,
+            "source": "Community",
+            "time_desc": "YouTube & Floor Feedback",
+            "text": "K11 certified coaches, CrossFit battle ropes, rowing machine, and boxing sessions keep workouts challenging and fun."
+        },
+        {
+            "id": "rev4",
+            "author": "Local Directory Member",
+            "rating": 5,
+            "source": "Justdial",
+            "time_desc": "Verified Rating",
+            "text": "Clean, hygienic, and motivating environment. Trainers help you with proper form and structured workout splits."
+        },
+        {
+            "id": "rev5",
+            "author": "Morning & Evening Trainee",
+            "rating": 5,
+            "source": "Google",
+            "time_desc": "Verified Feedback",
+            "text": "Great variety of functional and hybrid training drills. Note that peak evening hours can be lively, while mornings are quieter."
+        },
+        {
+            "id": "rev6",
+            "author": "Long-Term Member",
+            "rating": 5,
+            "source": "Google & Justdial",
+            "time_desc": "Est. 2015",
+            "text": "Operating since 2015 with consistent coaching quality and a welcoming community for weight loss and strength goals."
+        }
+    ]
+}
